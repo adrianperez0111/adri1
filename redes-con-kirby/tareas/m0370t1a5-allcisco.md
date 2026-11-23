@@ -4,21 +4,29 @@
 
 ### 1. Incidencias tenidas durante el proceso de configuración
 
-Durante la práctica tuve varios problemas con las conexiones entre los routers porque faltaban algunas rutas para que los paquetes pudieran llegar a su destino y volver. Lo solucioné añadiendo rutas estáticas y también configuramos RIP versión 2.
+Durante la práctica tuve varios problemas con las conexiones entre los routers porque faltaban algunas rutas para que los paquetes pudieran llegar a su destino y volver. Lo solucioné añadiendo rutas estáticas y también configuré RIP versión 2.
 
 Otro problema fue que el servidor de casa tenía una IP automática 169.254.x.x porque no estaba recibiendo una dirección por DHCP. Lo solucioné poniéndole una IP fija, 192.168.0.102.
 
-También tuvimos problemas para acceder a la web desde la empresa. Configuramos el Port Forwarding y tuve que añadir una ruta de retorno en Router0 hacia la red de la empresa.
+También tuve problemas para acceder a la web desde la empresa. Configuré el Port Forwarding y tuve que añadir una ruta de retorno en Router0 hacia la red de la empresa.
 
 Al final conseguí acceder a la web tanto por la IP como por el dominio www.casa.es.
+
+<figure><img src="../../.gitbook/assets/04_Incidencia_servidor_APIPA.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/03_Rutas_Router0.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. ¿Por qué no podemos acceder a la web del servidor de casa desde el ISP o la empresa? ¿Qué tenemos que configurar para poder hacerlo?
 
 Porque el servidor de casa tiene una IP privada, 192.168.0.102, y está detrás del router doméstico. Desde fuera no podemos acceder directamente a esa dirección.
 
-Para solucionarlo configuramos el **Port Forwarding** en el router de casa, redirigiendo el puerto TCP 80 hacia 192.168.0.102.
+Para solucionarlo configuré el **Port Forwarding** en el router de casa, redirigiendo el puerto TCP 80 hacia 192.168.0.102.
 
 Así, cuando desde la empresa entramos a http://13.0.0.2, el router manda la petición al servidor de casa y podemos ver su página web. También necesitamos tener las rutas bien configuradas para que la respuesta pueda volver.
+
+<figure><img src="../../.gitbook/assets/07_Port_Forwarding.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/08_Web_casa_desde_empresa_IP.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. ¿Cómo o qué detalle nos indica la conexión del router del proveedor de servicios con el home router de casa?
 
@@ -40,11 +48,15 @@ El router de casa recibe la petición y la redirige al servidor 192.168.0.102 gr
 
 Por último, el servidor envía el archivo HTML y el navegador lo interpreta para mostrar la página web.
 
+<figure><img src="../../.gitbook/assets/09_Web_casa_desde_empresa_DNS.png" alt=""><figcaption></figcaption></figure>
+
+
+
 ### 5. Cambia los DNS de los servidores y haz que todos apunten al server de Google 8.8.8.8
 
-Hemos cambiado la configuración DNS de los servidores para que todos utilicen la dirección 8.8.8.8.
+He cambiado la configuración DNS de los servidores para que todos utilicen la dirección 8.8.8.8.
 
-También configuramos un registro en el servidor DNS de Google que relaciona el dominio www.casa.es con la dirección 13.0.0.2.
+También configuré un registro en el servidor DNS de Google que relaciona el dominio www.casa.es con la dirección 13.0.0.2.
 
 Para comprobarlo entramos desde el PC de la empresa a http://www.casa.es y conseguimos abrir la página web correctamente.
 
@@ -57,6 +69,8 @@ Cuando el ordenador pregunta por www.casa.es, el servidor DNS 8.8.8.8 busca el r
 De esta manera podemos utilizar el nombre de la página sin tener que recordar su dirección IP.
 
 En nuestro caso no necesita consultar otros servidores porque ya tiene el registro guardado.
+
+<figure><img src="../../.gitbook/assets/servidor_google_dns.png" alt=""><figcaption></figcaption></figure>
 
 ### 6. Analiza la siguiente situación: Imagina que al escenario que hemos configurado LAN-WAN-HOMELAN añadimos una sucursal de la empresa (LAN) y queremos que utilice la misma dirección IP de red: 192.168.1.0/24. Dicha sucursal está también conectada al ISP.
 
