@@ -1,5 +1,9 @@
 ---
 icon: medal
+cover: >-
+  https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQjJjhg93LAoF4YiyQMrSm6iJsA7Y1JtJ2RbqcH_fTY0TzwTUNCKI2tkEVZcrn_9h8M3Sh-DZV0Bxfhi1W7uaLRxZYi6yBeXt_WOV2-q2JjIKGi2eJ0BRZANJFAFwhMhW0ZdHDWLJ4&usqp=CAc
+coverY: 0
+coverHeight: 379
 ---
 
 # A1 Dispositivos reales - con IA :-(
