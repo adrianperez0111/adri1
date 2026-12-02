@@ -12,7 +12,3 @@
 * [🏋️‍♂️ Apuntes](redes-con-kirby/apuntes/README.md)
   * [🈯 Elementos Clasificación](redes-con-kirby/apuntes/elementos-clasificacion.md)
   * [Cisco comandos](redes-con-kirby/apuntes/cisco-comandos.md)
-
-***
-
-* [adri1](<README (1).md>)
