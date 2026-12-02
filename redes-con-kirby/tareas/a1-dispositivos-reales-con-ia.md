@@ -275,7 +275,7 @@ show poe-port-status       ! consumo PoE por puerto
 
 Nuestra propuesta: usarlo como **switch de acceso en una oficina pequeña o una sucursal** de unas 20 personas, con teléfonos IP, un par de puntos de acceso Wi-Fi y alguna cámara.
 
-#### Dónde y con qué
+#### Dónde y con qué (Estructura de red)
 
 * **Ubicación:** en el armario de comunicaciones de la planta, en un rack de 19", con espacio a los lados para que respire y conectado a un SAI.
 * **Hacia abajo (puertos 1–24):** PCs, teléfonos IP, puntos de acceso, cámaras e impresoras.
