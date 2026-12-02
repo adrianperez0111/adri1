@@ -1,3 +1,7 @@
+---
+icon: medal
+---
+
 # A1 Dispositivos reales - con IA :-(
 
 ## ANÁLISIS TÉCNICO: SWITCH AVAYA ERS 3526T-PWR+
