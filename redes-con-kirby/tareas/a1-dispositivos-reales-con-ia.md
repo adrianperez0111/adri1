@@ -4,7 +4,7 @@ icon: medal
 
 # A1 Dispositivos reales - con IA :-(
 
-## ANÁLISIS TÉCNICO: SWITCH AVAYA ERS 3526T-PWR+
+## ANÁLISIS: SWITCH AVAYA ERS 3526T-PWR+
 
 Inspección física, interfaces, hardware interno, prestaciones e integración de un switch PoE+ de Avaya que abrimos en clase.
 
