@@ -10,8 +10,6 @@ Inspección física, interfaces, hardware interno, prestaciones e integración d
 
 **Equipo analizado:** switch Avaya Ethernet Routing Switch 3526T-PWR+
 
-**Módulo:** ASIX · Planificación y administración de redes
-
 El equipo que nos tocó es un switch gestionable de Avaya, de la serie ERS 3500. Es un switch de acceso con 24 puertos Fast Ethernet que dan corriente por PoE+ y unos pocos puertos Gigabit para conectarlo con el resto de la red. En clase lo abrimos, lo limpiamos y fuimos identificando qué hace cada parte. Los datos de rendimiento los hemos sacado de la ficha técnica y de la guía de instalación oficiales (Avaya y Extreme Networks, que es quien se quedó con esta línea de switches en 2017).
 
 ### 1. Inspección física e identificación
