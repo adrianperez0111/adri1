@@ -52,6 +52,8 @@ La configuración que utilizamos fue la siguiente:
 
 Si queremos modificar la IP de la LAN, tenemos que entrar en la configuración de red del router, cambiar su dirección IP y adaptar el rango del DHCP a la nueva red. Una vez guardados los cambios, tendremos que acceder al router utilizando la nueva dirección IP.
 
+<img src="../../.gitbook/assets/Pasted image 2026-12-14 11.19.29.png" alt="" height="619" width="602">
+
 **WIFI \[1p]**:
 
 1. **Red de invitado**: Investiga si el router dispone de 2.4GHz y 5GHz. De ser así, configura dos redes:
@@ -83,6 +85,10 @@ Desde el mapa de red del router pudimos ver los dispositivos que estaban conecta
 | Shei                  | 192.168.1.105    |
 
 Para bloquear un dispositivo concreto, podemos entrar en el apartado de control de acceso del router y añadir su dirección MAC a la lista negra. De esta manera, podemos restringir su acceso sin afectar al resto de los dispositivos conectados.
+
+<img src="../../.gitbook/assets/Pasted image 2026-12-14 11.20.28.png" alt="" height="487" width="602">
+
+<img src="../../.gitbook/assets/Pasted image 2026-12-14 11.20.52.png" alt="" height="521" width="602">
 
 **Restringir acceso \[1p]**:
 
@@ -139,6 +145,8 @@ De esta manera, cuando alguien intente acceder al puerto 80 de la dirección IP 
 
 También debemos asegurarnos de que el firewall del ordenador permita las conexiones al servidor Apache. Si queremos acceder desde Internet y no solamente desde la red del centro, dependerá también de la configuración de la red del centro.
 
+<img src="../../.gitbook/assets/Pasted image 2026-12-14 11.21.17.png" alt="" height="617" width="284">
+
 **Otros \[2p]:**
 
 1. Investiga, configura y explica otros tipos de configuraciones que\
@@ -155,6 +163,8 @@ Esta opción permite restringir determinados servicios o conexiones de red. Por 
 Control de acceso
 
 Nos permite decidir qué dispositivos pueden acceder a la red y cuáles no, utilizando listas blancas o listas negras.
+
+<img src="../../.gitbook/assets/Pasted image 2026-12-14 11.21.44.png" alt="" height="495" width="229">
 
 **Parte teórica \[3p]**
 
