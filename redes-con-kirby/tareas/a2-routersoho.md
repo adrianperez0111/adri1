@@ -99,11 +99,7 @@ Para aplicar esta restricción a un dispositivo concreto, tendríamos que añadi
 
 1. Copia el siguiente código html y crea una página web\
    llamada «index.html». O se lo pides a la IA.
-2.  Modifica el título o title y las etiquetas de título
-
-    y\
-    de párrafopara personalizarlo.
-    ------------------------------
+2. Modifica el título o title y las etiquetas de título y de párrafopara personalizarlo.
 3. Utiliza el XAMPP como servidor web en un PC del aula
 
 Para esta parte de la práctica creamos una página web personalizada llamada Patata Informática, en la que añadimos un mensaje de bienvenida, un botón y nuestros nombres en la parte inferior.
